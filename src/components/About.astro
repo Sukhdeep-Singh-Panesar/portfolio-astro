@@ -1,79 +1,140 @@
+
 ---
 
 ---
+
 <section id="about" class="scroll-mt-24 mx-auto max-w-6xl px-6 py-24">
-    <p class="text-sm font-semibold uppercase tracking-widest text-indigo-400">
-        About Me
-    </p>
 
-    <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-        The Person Behind the Code.
-    </h2>
+    <div class="grid items-center gap-16 lg:grid-cols-[1.5fr_1fr]">
 
-    <p class="mt-6 max-w-2xl text-base leading-7 text-slate-400">
-        I enjoy turning ideas into useful software and understanding
-        how things work behind the scenes.
-    </p>
-
-    <!--Two column layout-->
-    <div class="mt-12 grid gap-10 lg:grid-cols-2">
-
-        <!--Column 1-->
-        <div class="space-y-5 text-base leading-8 text-slate-300">
-            <p>
-                I'm studying Applied Computer Science at the University of Winnipeg, with a minor in Mathematics. What I enjoy most about programming is taking an idea, working through the challenges, and building something people can actually use.
+        <!-- About Me Content -->
+        <div>
+            <p class="text-sm font-semibold uppercase tracking-widest text-indigo-400">
+                About Me
             </p>
-            <p>
-                Projects like TaskHub have helped me develop my frontend skills, while PChat is allowing me to explore backend development, databases, and real-time communication. I'm always looking to improve how I build software, from the way it works to the experience it creates for users.
+
+            <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                The Person Behind the Code.
+            </h2>
+
+            <p class="mt-6 text-base leading-7 text-slate-400">
+                I enjoy turning ideas into useful software and understanding
+                how things work behind the scenes.
+            </p>
+
+            <div class="mt-8 space-y-5 text-base leading-8 text-slate-300">
+                <p>
+                    I'm studying Applied Computer Science at the University
+                    of Winnipeg, with a minor in Mathematics. What I enjoy
+                    most about programming is taking an idea, working through
+                    the challenges, and building something people can actually use.
+                </p>
+
+                <p>
+                    Projects like TaskHub have helped me develop my frontend
+                    skills, while PChat is allowing me to explore backend
+                    development, databases, and real-time communication.
+                    I'm always looking to improve how I build software,
+                    from the way it works to the experience it creates for users.
+                </p>
+            </div>
+
+            <p class="mt-6 text-sm font-medium text-indigo-400">
+                Based in Winnipeg, Canada
             </p>
         </div>
 
-        <!--Column 2-->
-        <div class="grid gap-4">
+        <!-- Profile Photograph -->
+        <div class="relative mx-auto w-full max-w-[300px]">
 
-            <!--Card 1-->
-            <div class="rounded-2xl border border-white/10 bg-slate-900/70 p-6 transition-colors duration-300 hover:border-indigo-400/40 hover:bg-slate-900">                <p class="text-sm font-semibold text-indigo-400">
-                    Education
-                </p>
-
-                <h3 class="mt-2 text-lg font-semibold text-white">
-                    University of Winnipeg
-                </h3>
-
-                <p class="mt-2 text-sm leading-6 text-slate-400">
-                    Bachelor of Science in Applied Computer Science,
-                    with a minor in Mathematics.
-                </p>
+            <!-- Background Glow -->
+            <div class="absolute -inset-8 rounded-full bg-indigo-500/15 blur-3xl">
             </div>
 
-            <!--Card 2-->
-            <div class="rounded-2xl border border-white/10 bg-slate-900/70 p-6 transition-colors duration-300 hover:border-indigo-400/40 hover:bg-slate-900">                <p class="text-sm font-semibold text-indigo-400">
-                    What I Build
-                </p>
-                <h3 class="mt-2 text-lg font-semibold text-white">
-                    Applications & Software
-                </h3>
-                <p class="mt-2 text-sm leading-6 text-slate-400">
-                    I build responsive web applications and practical tools,
-                    focusing on useful features, clean interfaces,
-                    and code that's easy to maintain.
-                </p>
+            <!-- Offset Indigo Frame -->
+            <div class="absolute inset-0 translate-x-4 translate-y-4 rounded-2xl border border-indigo-500/60">
             </div>
 
-            <!--Card 3-->
-            <div class="rounded-2xl border border-white/10 bg-slate-900/70 p-6 transition-colors duration-300 hover:border-indigo-400/40 hover:bg-slate-900">
-                <p class="text-sm font-semibold text-indigo-400">
-                    Current Focus
-                </p>
-
-                <h3 class="mt-2 text-lg font-semibold text-white">
-                    Backend & Cloud Development
-                </h3>
-
-                <p class="mt-2 text-sm leading-6 text-slate-400">
-                    I'm strengthening my skills in APIs, PostgreSQL, Docker, testing, and cloud deployment while building more complete full-stack applications.
-                </p>
+            <!-- Photograph -->
+            <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-slate-800 shadow-2xl">
+                <img
+                        src="/images/profile.jpeg"
+                        alt="Sukhdeep Singh Panesar"
+                        width="300"
+                        height="375"
+                        loading="lazy"
+                        class="aspect-[4/5] w-full object-cover object-top"
+                />
             </div>
+
+            <!-- Decorative Dot -->
+            <div class="absolute -right-4 -top-3 h-2 w-2 rounded-full bg-indigo-400">
+            </div>
+
         </div>
+
     </div>
+
+    <!-- Information Cards -->
+    <div class="mt-16 grid gap-6 md:grid-cols-3">
+        <!-- Education -->
+        <div class="space-y-3 rounded-2xl border border-white/10
+            bg-slate-900/70 p-6 transition-all duration-300
+            hover:-translate-y-1 hover:border-indigo-400/40
+            hover:bg-slate-900">
+            <p class="text-sm font-semibold text-indigo-400">
+                Education
+            </p>
+
+            <h3 class="text-lg font-semibold text-white">
+                University of Winnipeg
+            </h3>
+
+            <p class="text-sm leading-6 text-slate-400">
+                Bachelor of Science in Applied Computer Science,
+                with a minor in Mathematics.
+            </p>
+        </div>
+
+        <!-- What I Build -->
+        <div class="space-y-3 rounded-2xl border border-white/10
+            bg-slate-900/70 p-6 transition-all duration-300
+            hover:-translate-y-1 hover:border-indigo-400/40
+            hover:bg-slate-900">
+            <p class="text-sm font-semibold text-indigo-400">
+                What I Build
+            </p>
+
+            <h3 class="text-lg font-semibold text-white">
+                Applications &amp; Software
+            </h3>
+
+            <p class="text-sm leading-6 text-slate-400">
+                I build responsive web applications and practical tools,
+                focusing on useful features, clean interfaces,
+                and maintainable code.
+            </p>
+        </div>
+
+        <!-- Current Focus -->
+        <div class="space-y-3 rounded-2xl border border-white/10
+            bg-slate-900/70 p-6 transition-all duration-300
+            hover:-translate-y-1 hover:border-indigo-400/40
+            hover:bg-slate-900">
+            <p class="text-sm font-semibold text-indigo-400">
+                Current Focus
+            </p>
+
+            <h3 class="text-lg font-semibold text-white">
+                Backend &amp; Cloud Development
+            </h3>
+
+            <p class="text-sm leading-6 text-slate-400">
+                I'm strengthening my skills in APIs, PostgreSQL,
+                Docker, testing, and cloud deployment.
+            </p>
+        </div>
+
+    </div>
+
 </section>
