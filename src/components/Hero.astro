@@ -85,17 +85,17 @@
                     <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
 
                     <span class="ml-3 text-xs text-slate-400">
-                P Music - Discover Preview
+                PChat - Messenger Preview
             </span>
                 </div>
 
-                <!-- Actual P Music screenshot -->
-                <!-- Left: P Music  Screenshot -->
+                <!-- Actual P Chat screenshot -->
+                <!-- Left: P Chat  Screenshot -->
                 <div class="relative aspect-[16/10] overflow-hidden bg-slate-950 lg:aspect-auto lg:min-h-[320px]">
 
                     <img
-                            src="/images/p-music-discover.png"
-                            alt="P Music - Discover Preview"
+                            src="/images/pchat-preview.png"
+                            alt="PChat - Messenger Preview"
                             loading="lazy"
                             class="absolute inset-0 h-full w-full object-cover object-top"
                     />
@@ -142,14 +142,14 @@
                             <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
 
                             <span class="ml-3 text-xs text-slate-400">
-                                P Music - Discover
+                                PChat - Messenger
                             </span>
                         </div>
 
                         <!-- Actual screenshot -->
                         <img
-                                src="/images/p-music-discover.png"
-                                alt="P Music discovery dashboard"
+                                src="/images/pchat-dashboard.png"
+                                alt="PChat messaging dashboard"
                                 loading="lazy"
                                 class="block h-auto w-full"
                         />
@@ -166,28 +166,37 @@
                 </p>
 
                 <h2 class="text-3xl font-bold tracking-tight text-white">
-                    P Music
+                    PChat
                 </h2>
 
                 <p class="mt-4 max-w-lg text-base leading-7 text-slate-400">
-                    A full-stack music streaming application featuring
-                    music discovery, audio playback, secure authentication,
-                    and personalized playlists.
+                    A full-stack real-time messaging application featuring
+                    secure authentication, user discovery, private conversations,
+                    persistent message history, and responsive light and dark themes.
                 </p>
 
                 <div class="mt-6 flex flex-wrap gap-2">
-                    <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">Next.js</span>
-                    <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">TypeScript</span>
-                    <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">Tailwind CSS</span>
-                    <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">PostgreSQL</span>
-                    <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">Prisma</span>
-                    <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">Clerk</span>
+                    {[
+                        "Next.js",
+                        "NestJS",
+                        "TypeScript",
+                        "PostgreSQL",
+                        "Prisma",
+                        "Socket.IO",
+                        "Better Auth",
+                        "Google Cloud",
+                        "Docker"
+                    ].map((technology) => (
+                            <span class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs text-slate-300">
+            {technology}
+        </span>
+                    ))}
                 </div>
 
                 <div class="mt-8 flex flex-wrap items-center gap-5">
 
                     <a
-                            href="https://p-music-app.vercel.app/"
+                            href="https://pchat-live.duckdns.org"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="inline-flex items-center rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400"
@@ -200,7 +209,7 @@
                             />
                     </a>
                             <a
-                                href="https://github.com/Sukhdeep-Singh-Panesar/p-music-app"
+                                href="https://github.com/Sukhdeep-Singh-Panesar/pchat"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="inline-flex items-center gap-2 rounded-lg border border-slate-600 bg-slate-900/60 px-5 py-3 text-sm font-semibold text-slate-200 transition-all duration-300 hover:border-indigo-400 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400"
